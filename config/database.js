@@ -16,7 +16,7 @@ const db = mysql.createPool({
     host: 'localhost',
     user: 'root',
     password: '',
-    database: 'projeto_backend_angela',
+    database: 'projeto_node_ds',
     port: 3306
 });
 
